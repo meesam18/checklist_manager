@@ -29,15 +29,24 @@ This is a checklist manager program that lets you save destinations (local or ov
 ```bash
 git clone https://github.com/meesam18/project.git
 cd project
+```
+
+## Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+## Run the program:
+```bash
+python project.py
+```
 
 ## Requirements:
+Python 3.8+
 tabulate
 rich
 prompt_toolkit
 
-You can just do
-
-pip install -r requirements.txt
 
 ## Example usage:
 ...
